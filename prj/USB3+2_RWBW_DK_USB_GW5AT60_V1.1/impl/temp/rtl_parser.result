@@ -1,0 +1,888 @@
+[
+    {
+        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/TOP.sv",
+        "InstLine": 1,
+        "InstName": "usb2_3_top",
+        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/TOP.sv",
+        "ModuleLine": 1,
+        "ModuleName": "usb2_3_top",
+        "SubInsts": [
+            {
+                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/TOP.sv",
+                "InstLine": 35,
+                "InstName": "pll",
+                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/gowin_pll/gowin_pll.v",
+                "ModuleLine": 1,
+                "ModuleName": "Gowin_PLL",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/gowin_pll/gowin_pll.v",
+                        "InstLine": 26,
+                        "InstName": "u_pll",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/gowin_pll/gowin_pll_mod.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "Gowin_PLL_MOD"
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/gowin_pll/gowin_pll.v",
+                        "InstLine": 41,
+                        "InstName": "u_pll_init",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/pll_init.v",
+                        "ModuleLine": 4,
+                        "ModuleName": "PLL_INIT"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/TOP.sv",
+                "InstLine": 55,
+                "InstName": "usb2_top",
+                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb2_top.sv",
+                "ModuleLine": 3,
+                "ModuleName": "Top_usb2",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb2_top.sv",
+                        "InstLine": 145,
+                        "InstName": "u_usb_device_controller_top",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb_device_controller/usb_device_controller.v",
+                        "ModuleLine": 6821,
+                        "ModuleName": "USB_Device_Controller_Top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb_device_controller/usb_device_controller.v",
+                                "InstLine": 6952,
+                                "InstName": "u_usb_device_controller",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb_device_controller/usb_device_controller.v",
+                                "ModuleLine": 15,
+                                "ModuleName": "~usb_device_controller.USB_Device_Controller_Top"
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb2_top.sv",
+                        "InstLine": 213,
+                        "InstName": "u_USB_SoftPHY_Top",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+                        "ModuleLine": 4943,
+                        "ModuleName": "USB2_0_SoftPHY_Top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+                                "InstLine": 5020,
+                                "InstName": "usb2_0_softphy",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+                                "ModuleLine": 15,
+                                "ModuleName": "~usb2_0_softphy.USB2_0_SoftPHY_Top"
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb2_top.sv",
+                        "InstLine": 262,
+                        "InstName": "u_usb_desc",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_des/usb_descriptor.sv",
+                        "ModuleLine": 24,
+                        "ModuleName": "usb_desc"
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb2_top.sv",
+                        "InstLine": 300,
+                        "InstName": "USB_EP0_ctrl_inst",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/USB_EP0_ctrl.sv",
+                        "ModuleLine": 7,
+                        "ModuleName": "USB_EP0_ctrl"
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb2_top.sv",
+                        "InstLine": 398,
+                        "InstName": "u_usb_ep_top",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_ep_top.sv",
+                        "ModuleLine": 4,
+                        "ModuleName": "usb_ep_top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_ep_top.sv",
+                                "InstLine": 163,
+                                "InstName": "gen_ep_logic[1].gen_fifo_out.u_cdc_out_buf",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "usb_cdc_out_buf",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+                                        "InstLine": 66,
+                                        "InstName": "sync_rx_pkt_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/sync_rx_pkt_fifo.v",
+                                        "ModuleLine": 22,
+                                        "ModuleName": "sync_rx_pkt_fifo"
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+                                        "InstLine": 111,
+                                        "InstName": "clk_cross_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/clk_cross_fifo.sv",
+                                        "ModuleLine": 3,
+                                        "ModuleName": "clk_cross_fifo"
+                                    }
+                                ]
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_ep_top.sv",
+                                "InstLine": 254,
+                                "InstName": "gen_ep_logic[1].gen_CDC_in.u_cdc_in_buf",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "usb_cdc_in_buf",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+                                        "InstLine": 50,
+                                        "InstName": "clk_cross_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/clk_cross_fifo.sv",
+                                        "ModuleLine": 3,
+                                        "ModuleName": "clk_cross_fifo"
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+                                        "InstLine": 113,
+                                        "InstName": "sync_tx_pkt_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/sync_tx_pkt_fifo.v",
+                                        "ModuleLine": 22,
+                                        "ModuleName": "sync_tx_pkt_fifo"
+                                    }
+                                ]
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_ep_top.sv",
+                                "InstLine": 163,
+                                "InstName": "gen_ep_logic[2].gen_fifo_out.u_cdc_out_buf",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "usb_cdc_out_buf",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+                                        "InstLine": 66,
+                                        "InstName": "sync_rx_pkt_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/sync_rx_pkt_fifo.v",
+                                        "ModuleLine": 22,
+                                        "ModuleName": "sync_rx_pkt_fifo"
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+                                        "InstLine": 111,
+                                        "InstName": "clk_cross_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/clk_cross_fifo.sv",
+                                        "ModuleLine": 3,
+                                        "ModuleName": "clk_cross_fifo"
+                                    }
+                                ]
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_ep_top.sv",
+                                "InstLine": 254,
+                                "InstName": "gen_ep_logic[2].gen_CDC_in.u_cdc_in_buf",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "usb_cdc_in_buf",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+                                        "InstLine": 50,
+                                        "InstName": "clk_cross_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/clk_cross_fifo.sv",
+                                        "ModuleLine": 3,
+                                        "ModuleName": "clk_cross_fifo"
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+                                        "InstLine": 113,
+                                        "InstName": "sync_tx_pkt_fifo",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB2.0/usb_endpoint/sync_tx_pkt_fifo.v",
+                                        "ModuleLine": 22,
+                                        "ModuleName": "sync_tx_pkt_fifo"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/TOP.sv",
+                "InstLine": 77,
+                "InstName": "usb3_top",
+                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_top.sv",
+                "ModuleLine": 2,
+                "ModuleName": "Top_usb3",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_top.sv",
+                        "InstLine": 154,
+                        "InstName": "Inst_SSCPLL_Top",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/sscpll/sscpll.v",
+                        "ModuleLine": 1652,
+                        "ModuleName": "SSCPLL_Top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/sscpll/sscpll.v",
+                                "InstLine": 1667,
+                                "InstName": "u_gwfpll",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/sscpll/sscpll.v",
+                                "ModuleLine": 15,
+                                "ModuleName": "~gwfpll.SSCPLL_Top"
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_top.sv",
+                        "InstLine": 253,
+                        "InstName": "cc_ctrl_inst",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/iic/gw_i2c_master.v",
+                        "ModuleLine": 5,
+                        "ModuleName": "gw_i2c_master",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/iic/gw_i2c_master.v",
+                                "InstLine": 112,
+                                "InstName": "u_iic_controller",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/iic/iic_controller.v",
+                                "ModuleLine": 3,
+                                "ModuleName": "iic_controller"
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/iic/gw_i2c_master.v",
+                                "InstLine": 130,
+                                "InstName": "u_i2c_master_top",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/i2c_master/i2c_master.v",
+                                "ModuleLine": 972,
+                                "ModuleName": "I2C_MASTER_Top",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/i2c_master/i2c_master.v",
+                                        "InstLine": 1015,
+                                        "InstName": "u_i2c_master",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/i2c_master/i2c_master.v",
+                                        "ModuleLine": 15,
+                                        "ModuleName": "~i2c_master.I2C_MASTER_Top"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_top.sv",
+                        "InstLine": 270,
+                        "InstName": "SerDes_Top_inst",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/serdes.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "SerDes_Top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/serdes.v",
+                                "InstLine": 567,
+                                "InstName": "upar_arbiter_wrap_SerDes_Top_inst",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/upar_arbiter/upar_arbiter.v",
+                                "ModuleLine": 2029,
+                                "ModuleName": "~upar_arbiter_wrap.SerDes_Top",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/upar_arbiter/upar_arbiter.v",
+                                        "InstLine": 2076,
+                                        "InstName": "u_upar_arbiter",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/upar_arbiter/upar_arbiter.v",
+                                        "ModuleLine": 14,
+                                        "ModuleName": "~upar_arbiter.SerDes_Top"
+                                    }
+                                ]
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/serdes.v",
+                                "InstLine": 591,
+                                "InstName": "USB3_2_PHY_Top_inst",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/usb3_2_phy/usb3_2_phy.v",
+                                "ModuleLine": 31107,
+                                "ModuleName": "USB3_2_PHY_Top",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/usb3_2_phy/usb3_2_phy.v",
+                                        "InstLine": 31272,
+                                        "InstName": "Inst_usb3_2_phy",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/serdes/usb3_2_phy/usb3_2_phy.v",
+                                        "ModuleLine": 14,
+                                        "ModuleName": "~usb3_2_phy.USB3_2_PHY_Top"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_top.sv",
+                        "InstLine": 337,
+                        "InstName": "USB3_2_Device_Controller_Top_inst",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/USB3_2_Device_Controller_Top.sv",
+                        "ModuleLine": 2,
+                        "ModuleName": "USB3_2_Device_Controller_Top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/USB3_2_Device_Controller_Top.sv",
+                                "InstLine": 85,
+                                "InstName": "usb3_2_device_controller_inst",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_2_device_controller.sv",
+                                "ModuleLine": 6,
+                                "ModuleName": "~usb3_2_device_controller.USB3_2_Device_Controller_Top",
+                                "SubInsts": [
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_2_device_controller.sv",
+                                        "InstLine": 268,
+                                        "InstName": "iu3p",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                        "ModuleLine": 29182,
+                                        "ModuleName": "~usb3_pipe.USB3_2_Device_Controller_Top",
+                                        "SubInsts": [
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                "InstLine": 33107,
+                                                "InstName": "iu3p_5g",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                "ModuleLine": 11370,
+                                                "ModuleName": "~usb3_pipe_5g.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                        "InstLine": 19645,
+                                                        "InstName": "iu3rds",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                        "ModuleLine": 882,
+                                                        "ModuleName": "~usb3_descramble.USB3_2_Device_Controller_Top",
+                                                        "SubInsts": [
+                                                            {
+                                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                                "InstLine": 7528,
+                                                                "InstName": "iu3srx",
+                                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                                "ModuleLine": 54,
+                                                                "ModuleName": "~usb3_lfsr.USB3_2_Device_Controller_Top"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                        "InstLine": 19662,
+                                                        "InstName": "iu3ss",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                        "ModuleLine": 8158,
+                                                        "ModuleName": "~usb3_scramble.USB3_2_Device_Controller_Top",
+                                                        "SubInsts": [
+                                                            {
+                                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                                "InstLine": 11349,
+                                                                "InstName": "iu3srx",
+                                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                                "ModuleLine": 7543,
+                                                                "ModuleName": "~usb3_lfsr.USB3_2_Device_Controller_Top_0"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                "InstLine": 33165,
+                                                "InstName": "iu3p_10g",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                "ModuleLine": 20185,
+                                                "ModuleName": "~usb3_pipe_10g.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                        "InstLine": 29165,
+                                                        "InstName": "sync_fifo_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+                                                        "ModuleLine": 19681,
+                                                        "ModuleName": "~sync_fifo.USB3_2_Device_Controller_Top"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_2_device_controller.sv",
+                                        "InstLine": 367,
+                                        "InstName": "iu3lt",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_ltssm_device.vg",
+                                        "ModuleLine": 61,
+                                        "ModuleName": "~usb3_ltssm_device.USB3_2_Device_Controller_Top"
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_2_device_controller.sv",
+                                        "InstLine": 504,
+                                        "InstName": "iu3l",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                        "ModuleLine": 72277,
+                                        "ModuleName": "~usb3_link.USB3_2_Device_Controller_Top",
+                                        "SubInsts": [
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152701,
+                                                "InstName": "usb3_TxHp_inst",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 54,
+                                                "ModuleName": "~usb3_TxHp.USB3_2_Device_Controller_Top"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152714,
+                                                "InstName": "usb3_TXLgood_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 2044,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152725,
+                                                "InstName": "usb3_TXLcrd_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 2289,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152737,
+                                                "InstName": "usb3_TXLup_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 2530,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_1"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152745,
+                                                "InstName": "usb3_TXLau_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 2736,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_2"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152756,
+                                                "InstName": "usb3_TXLgo_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 2974,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_3"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152768,
+                                                "InstName": "usb3_TXLpma_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 3214,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_4"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152776,
+                                                "InstName": "usb3_TXLbad_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 3439,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_5"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152786,
+                                                "InstName": "usb3_TXLtry_cache",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 3663,
+                                                "ModuleName": "~usb3_TXLcmd.USB3_2_Device_Controller_Top_6"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152794,
+                                                "InstName": "dpp_crc_append",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 16360,
+                                                "ModuleName": "~dpp_crc_append.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32264,
+                                                        "InstName": "iu3cdptx64",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 3869,
+                                                        "ModuleName": "~usb3_crc_dpp64.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32269,
+                                                        "InstName": "iu3cdptx56",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 6535,
+                                                        "ModuleName": "~usb3_crc_dpp56.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32274,
+                                                        "InstName": "iu3cdptx48",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 8837,
+                                                        "ModuleName": "~usb3_crc_dpp48.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32279,
+                                                        "InstName": "iu3cdptx40",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 10870,
+                                                        "ModuleName": "~usb3_crc_dpp40.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32284,
+                                                        "InstName": "iu3cdptx32",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 12634,
+                                                        "ModuleName": "~usb3_crc_dpp32.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32289,
+                                                        "InstName": "iu3cdptx24",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 14220,
+                                                        "ModuleName": "~usb3_crc_dpp24.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32294,
+                                                        "InstName": "iu3cdptx16",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 15267,
+                                                        "ModuleName": "~usb3_crc_dpp16.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "InstLine": 32299,
+                                                        "InstName": "iu3cdptx8",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                        "ModuleLine": 15974,
+                                                        "ModuleName": "~usb3_crc_dpp8.USB3_2_Device_Controller_Top"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152816,
+                                                "InstName": "dpp_os_append",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 32311,
+                                                "ModuleName": "~dpp_os_append.USB3_2_Device_Controller_Top"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152828,
+                                                "InstName": "GEN1_DPP_buff",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 36133,
+                                                "ModuleName": "~GEN1_DPP_buff.USB3_2_Device_Controller_Top"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152839,
+                                                "InstName": "iu3ccw5",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 36603,
+                                                "ModuleName": "~usb3_crc_cw.USB3_2_Device_Controller_Top"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152843,
+                                                "InstName": "dpp_buff_inst",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 36625,
+                                                "ModuleName": "~dpp_buff.USB3_2_Device_Controller_Top"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152856,
+                                                "InstName": "iu3cdprx64",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 59765,
+                                                "ModuleName": "~usb3_crc_dpp64.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152861,
+                                                "InstName": "iu3cdprx56",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 62456,
+                                                "ModuleName": "~usb3_crc_dpp56.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152866,
+                                                "InstName": "iu3cdprx48",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 64755,
+                                                "ModuleName": "~usb3_crc_dpp48.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152871,
+                                                "InstName": "iu3cdprx40",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 66749,
+                                                "ModuleName": "~usb3_crc_dpp40.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152876,
+                                                "InstName": "iu3cdprx32",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 68538,
+                                                "ModuleName": "~usb3_crc_dpp32.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152881,
+                                                "InstName": "iu3cdprx24",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 70122,
+                                                "ModuleName": "~usb3_crc_dpp24.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152886,
+                                                "InstName": "iu3cdprx16",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 71184,
+                                                "ModuleName": "~usb3_crc_dpp16.USB3_2_Device_Controller_Top_0"
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "InstLine": 152891,
+                                                "InstName": "iu3cdprx8",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_link.vg",
+                                                "ModuleLine": 71882,
+                                                "ModuleName": "~usb3_crc_dpp8.USB3_2_Device_Controller_Top_0"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_2_device_controller.sv",
+                                        "InstLine": 681,
+                                        "InstName": "iu3r",
+                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+                                        "ModuleLine": 5,
+                                        "ModuleName": "~usb3_protocol.USB3_2_Device_Controller_Top",
+                                        "SubInsts": [
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+                                                "InstLine": 1976,
+                                                "InstName": "usb3_ep0_inst",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_ep0.v",
+                                                "ModuleLine": 5,
+                                                "ModuleName": "~usb3_ep0.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_ep0.v",
+                                                        "InstLine": 194,
+                                                        "InstName": "ep0_transfer_out_mem_ping_pong",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_out_mem_ping_pong.USB3_2_Device_Controller_Top",
+                                                        "SubInsts": [
+                                                            {
+                                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                                "InstLine": 120,
+                                                                "InstName": "GEN_TRANSFER_OUT_MEM[0].transfer_out_mem_inst",
+                                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+                                                                "ModuleLine": 5,
+                                                                "ModuleName": "~transfer_out_mem.USB3_2_Device_Controller_Top"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_ep0.v",
+                                                        "InstLine": 498,
+                                                        "InstName": "ep0_transfer_in_mem_ping_pong",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_in_mem_ping_pong.USB3_2_Device_Controller_Top",
+                                                        "SubInsts": [
+                                                            {
+                                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                                "InstLine": 221,
+                                                                "InstName": "GEN_TRANSFER_IN_MEM[0].transfer_in_mem_inst",
+                                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+                                                                "ModuleLine": 5,
+                                                                "ModuleName": "~transfer_in_mem.USB3_2_Device_Controller_Top"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+                                                "InstLine": 2066,
+                                                "InstName": "gen_in_ep_ping_pong[1].transfer_in_mem_ping_pong_inst",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                "ModuleLine": 5,
+                                                "ModuleName": "~transfer_in_mem_ping_pong.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                        "InstLine": 221,
+                                                        "InstName": "GEN_TRANSFER_IN_MEM[0].transfer_in_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_in_mem.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                        "InstLine": 221,
+                                                        "InstName": "GEN_TRANSFER_IN_MEM[1].transfer_in_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_in_mem.USB3_2_Device_Controller_Top"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+                                                "InstLine": 2066,
+                                                "InstName": "gen_in_ep_ping_pong[2].transfer_in_mem_ping_pong_inst",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                "ModuleLine": 5,
+                                                "ModuleName": "~transfer_in_mem_ping_pong.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                        "InstLine": 221,
+                                                        "InstName": "GEN_TRANSFER_IN_MEM[0].transfer_in_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_in_mem.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                        "InstLine": 221,
+                                                        "InstName": "GEN_TRANSFER_IN_MEM[1].transfer_in_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_in_mem.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+                                                        "InstLine": 221,
+                                                        "InstName": "GEN_TRANSFER_IN_MEM[2].transfer_in_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_in_mem.USB3_2_Device_Controller_Top"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+                                                "InstLine": 2117,
+                                                "InstName": "gen_out_ep_ping_pong[1].transfer_out_mem_ping_pong",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                "ModuleLine": 5,
+                                                "ModuleName": "~transfer_out_mem_ping_pong.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                        "InstLine": 120,
+                                                        "InstName": "GEN_TRANSFER_OUT_MEM[0].transfer_out_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_out_mem.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                        "InstLine": 120,
+                                                        "InstName": "GEN_TRANSFER_OUT_MEM[1].transfer_out_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_out_mem.USB3_2_Device_Controller_Top"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+                                                "InstLine": 2117,
+                                                "InstName": "gen_out_ep_ping_pong[2].transfer_out_mem_ping_pong",
+                                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                "ModuleLine": 5,
+                                                "ModuleName": "~transfer_out_mem_ping_pong.USB3_2_Device_Controller_Top",
+                                                "SubInsts": [
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                        "InstLine": 120,
+                                                        "InstName": "GEN_TRANSFER_OUT_MEM[0].transfer_out_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_out_mem.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                        "InstLine": 120,
+                                                        "InstName": "GEN_TRANSFER_OUT_MEM[1].transfer_out_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_out_mem.USB3_2_Device_Controller_Top"
+                                                    },
+                                                    {
+                                                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+                                                        "InstLine": 120,
+                                                        "InstName": "GEN_TRANSFER_OUT_MEM[2].transfer_out_mem_inst",
+                                                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+                                                        "ModuleLine": 5,
+                                                        "ModuleName": "~transfer_out_mem.USB3_2_Device_Controller_Top"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_top.sv",
+                        "InstLine": 414,
+                        "InstName": "UserLayer_top_inst",
+                        "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/UserLayer_top.sv",
+                        "ModuleLine": 1,
+                        "ModuleName": "UserLayer_top",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/UserLayer_top.sv",
+                                "InstLine": 53,
+                                "InstName": "ControlTransfer_inst",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/ControlTransfer.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "ControlTransfer"
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/UserLayer_top.sv",
+                                "InstLine": 94,
+                                "InstName": "EP1_loopback_inst",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/EP1_loopback.v",
+                                "ModuleLine": 1,
+                                "ModuleName": "EP1_loopback"
+                            },
+                            {
+                                "InstFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/UserLayer_top.sv",
+                                "InstLine": 140,
+                                "InstName": "EP2_speed_inst",
+                                "ModuleFile": "E:/4.upload_version/0.IP_renew/1.9.12.04/1.reserved/USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2_upload/src/rtl/USB3.2/usb3_2_user_layer/EP2_speed.v",
+                                "ModuleLine": 1,
+                                "ModuleName": "EP2_speed"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="usb2_3_top" Register="2" T_Register="16190(2)" T_Alu="1263(0)" T_Lut="28797(0)" T_MULTALU27X18="1(0)" T_Bsram="51(0)" T_Ssram="106(0)">
+ <SubModule name="pll" T_Register="99(0)" T_Alu="17(0)" T_Lut="159(0)" T_Bsram="1(0)">
+  <SubModule name="u_pll"/>
+  <SubModule name="u_pll_init" Register="99" Alu="17" Lut="159" Bsram="1" T_Register="99(99)" T_Alu="17(17)" T_Lut="159(159)" T_Bsram="1(1)"/>
+ </SubModule>
+ <SubModule name="usb2_top" Register="50" Alu="38" Lut="39" T_Register="1663(50)" T_Alu="488(38)" T_Lut="3698(39)" T_Bsram="12(0)" T_Ssram="24(0)">
+  <SubModule name="u_usb_device_controller_top" Register="499" Alu="112" Lut="1462" T_Register="499(499)" T_Alu="112(112)" T_Lut="1462(1462)"/>
+  <SubModule name="u_USB_SoftPHY_Top" Register="438" Alu="14" Lut="1064" Bsram="2" T_Register="438(438)" T_Alu="14(14)" T_Lut="1064(1064)" T_Bsram="2(2)"/>
+  <SubModule name="u_usb_desc" Lut="266" T_Lut="266(266)"/>
+  <SubModule name="USB_EP0_ctrl_inst" Register="153" Lut="214" T_Register="153(153)" T_Lut="214(214)"/>
+  <SubModule name="u_usb_ep_top" Register="4" Lut="228" T_Register="523(4)" T_Alu="324(0)" T_Lut="653(228)" T_Bsram="10(0)" T_Ssram="24(0)">
+   <SubModule name="gen_ep_logic[1].gen_fifo_out.u_cdc_out_buf" Register="15" Lut="8" T_Register="123(15)" T_Alu="72(0)" T_Lut="103(8)" T_Bsram="2(0)" T_Ssram="8(0)">
+    <SubModule name="sync_rx_pkt_fifo" Register="43" Alu="60" Lut="30" Bsram="2" T_Register="43(43)" T_Alu="60(60)" T_Lut="30(30)" T_Bsram="2(2)"/>
+    <SubModule name="clk_cross_fifo" Register="65" Alu="12" Lut="65" Ssram="8" T_Register="65(65)" T_Alu="12(12)" T_Lut="65(65)" T_Ssram="8(8)"/>
+   </SubModule>
+   <SubModule name="gen_ep_logic[1].gen_CDC_in.u_cdc_in_buf" Register="15" Lut="4" T_Register="145(15)" T_Alu="90(0)" T_Lut="120(4)" T_Bsram="4(0)" T_Ssram="8(0)">
+    <SubModule name="clk_cross_fifo" Register="64" Alu="6" Lut="57" Ssram="8" T_Register="64(64)" T_Alu="6(6)" T_Lut="57(57)" T_Ssram="8(8)"/>
+    <SubModule name="sync_tx_pkt_fifo" Register="66" Alu="84" Lut="59" Bsram="4" T_Register="66(66)" T_Alu="84(84)" T_Lut="59(59)" T_Bsram="4(4)"/>
+   </SubModule>
+   <SubModule name="gen_ep_logic[2].gen_fifo_out.u_cdc_out_buf" Register="6" Lut="7" T_Register="106(6)" T_Alu="72(0)" T_Lut="80(7)">
+    <SubModule name="sync_rx_pkt_fifo" Register="43" Alu="60" Lut="29" T_Register="43(43)" T_Alu="60(60)" T_Lut="29(29)"/>
+    <SubModule name="clk_cross_fifo" Register="57" Alu="12" Lut="44" T_Register="57(57)" T_Alu="12(12)" T_Lut="44(44)"/>
+   </SubModule>
+   <SubModule name="gen_ep_logic[2].gen_CDC_in.u_cdc_in_buf" Register="15" Lut="4" T_Register="145(15)" T_Alu="90(0)" T_Lut="122(4)" T_Bsram="4(0)" T_Ssram="8(0)">
+    <SubModule name="clk_cross_fifo" Register="64" Alu="6" Lut="58" Ssram="8" T_Register="64(64)" T_Alu="6(6)" T_Lut="58(58)" T_Ssram="8(8)"/>
+    <SubModule name="sync_tx_pkt_fifo" Register="66" Alu="84" Lut="60" Bsram="4" T_Register="66(66)" T_Alu="84(84)" T_Lut="60(60)" T_Bsram="4(4)"/>
+   </SubModule>
+  </SubModule>
+ </SubModule>
+ <SubModule name="usb3_top" Register="60" Alu="53" Lut="26" T_Register="14426(60)" T_Alu="758(53)" T_Lut="24940(26)" T_MULTALU27X18="1(0)" T_Bsram="38(0)" T_Ssram="82(0)">
+  <SubModule name="Inst_SSCPLL_Top" Register="215" Alu="131" Lut="188" Bsram="1" T_Register="215(215)" T_Alu="131(131)" T_Lut="188(188)" T_Bsram="1(1)"/>
+  <SubModule name="cc_ctrl_inst" T_Register="191(0)" T_Lut="456(0)">
+   <SubModule name="u_iic_controller" Register="81" Lut="258" T_Register="81(81)" T_Lut="258(258)"/>
+   <SubModule name="u_i2c_master_top" Register="110" Lut="198" T_Register="110(110)" T_Lut="198(198)"/>
+  </SubModule>
+  <SubModule name="SerDes_Top_inst" T_Register="3560(0)" T_Alu="63(0)" T_Lut="6049(0)" T_Bsram="5(0)">
+   <SubModule name="upar_arbiter_wrap_SerDes_Top_inst" Register="149" Lut="237" T_Register="149(149)" T_Lut="237(237)"/>
+   <SubModule name="USB3_2_PHY_Top_inst" Register="3411" Alu="63" Lut="5812" Bsram="5" T_Register="3411(3411)" T_Alu="63(63)" T_Lut="5812(5812)" T_Bsram="5(5)"/>
+  </SubModule>
+  <SubModule name="USB3_2_Device_Controller_Top_inst" T_Register="9736(0)" T_Alu="490(0)" T_Lut="17250(0)" T_MULTALU27X18="1(0)" T_Bsram="30(0)" T_Ssram="82(0)">
+   <SubModule name="usb3_2_device_controller_inst" Register="217" Lut="8" T_Register="9736(217)" T_Alu="490(0)" T_Lut="17250(8)" T_MULTALU27X18="1(0)" T_Bsram="30(0)" T_Ssram="82(0)">
+    <SubModule name="iu3p" Register="158" Lut="112" T_Register="1463(158)" T_Alu="78(0)" T_Lut="2140(112)" T_Bsram="2(0)">
+     <SubModule name="iu3p_5g" Register="283" Alu="20" Lut="658" T_Register="871(283)" T_Alu="44(20)" T_Lut="1411(658)">
+      <SubModule name="iu3rds" Register="326" Alu="3" Lut="482" T_Register="374(326)" T_Alu="3(3)" T_Lut="538(482)">
+       <SubModule name="iu3srx" Register="48" Lut="56" T_Register="48(48)" T_Lut="56(56)"/>
+      </SubModule>
+      <SubModule name="iu3ss" Register="198" Alu="21" Lut="159" T_Register="214(198)" T_Alu="21(21)" T_Lut="215(159)">
+       <SubModule name="iu3srx" Register="16" Lut="56" T_Register="16(16)" T_Lut="56(56)"/>
+      </SubModule>
+     </SubModule>
+     <SubModule name="iu3p_10g" Register="415" Alu="26" Lut="593" T_Register="434(415)" T_Alu="34(26)" T_Lut="617(593)" T_Bsram="2(0)">
+      <SubModule name="sync_fifo_inst" Register="19" Alu="8" Lut="24" Bsram="2" T_Register="19(19)" T_Alu="8(8)" T_Lut="24(24)" T_Bsram="2(2)"/>
+     </SubModule>
+    </SubModule>
+    <SubModule name="iu3lt" Register="352" Alu="75" Lut="1435" T_Register="352(352)" T_Alu="75(75)" T_Lut="1435(1435)"/>
+    <SubModule name="iu3l" Register="4043" Alu="84" Lut="4766" MULTALU27X18="1" Bsram="2" Ssram="45" T_Register="6312(4043)" T_Alu="137(84)" T_Lut="10815(4766)" T_MULTALU27X18="1(1)" T_Bsram="4(2)" T_Ssram="77(45)">
+     <SubModule name="usb3_TxHp_inst" Register="200" Alu="2" Lut="7" Ssram="24" T_Register="200(200)" T_Alu="2(2)" T_Lut="7(7)" T_Ssram="24(24)"/>
+     <SubModule name="usb3_TXLgood_cache" Register="13" Alu="3" Lut="10" Ssram="1" T_Register="13(13)" T_Alu="3(3)" T_Lut="10(10)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLcrd_cache" Register="13" Alu="3" Lut="9" Ssram="1" T_Register="13(13)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLup_cache" Register="10" Alu="3" Lut="9" Ssram="1" T_Register="10(10)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLau_cache" Register="12" Alu="3" Lut="9" Ssram="1" T_Register="12(12)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLgo_cache" Register="12" Alu="3" Lut="9" Ssram="1" T_Register="12(12)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLpma_cache" Register="12" Alu="3" Lut="9" Ssram="1" T_Register="12(12)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLbad_cache" Register="11" Alu="3" Lut="9" Ssram="1" T_Register="11(11)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="usb3_TXLtry_cache" Register="10" Alu="3" Lut="9" Ssram="1" T_Register="10(10)" T_Alu="3(3)" T_Lut="9(9)" T_Ssram="1(1)"/>
+     <SubModule name="dpp_crc_append" Register="1153" Lut="701" T_Register="1153(1153)" T_Lut="2169(701)">
+      <SubModule name="iu3cdptx64" Lut="310" T_Lut="310(310)"/>
+      <SubModule name="iu3cdptx56" Lut="271" T_Lut="271(271)"/>
+      <SubModule name="iu3cdptx48" Lut="237" T_Lut="237(237)"/>
+      <SubModule name="iu3cdptx40" Lut="208" T_Lut="208(208)"/>
+      <SubModule name="iu3cdptx32" Lut="187" T_Lut="187(187)"/>
+      <SubModule name="iu3cdptx24" Lut="123" T_Lut="123(123)"/>
+      <SubModule name="iu3cdptx16" Lut="84" T_Lut="84(84)"/>
+      <SubModule name="iu3cdptx8" Lut="48" T_Lut="48(48)"/>
+     </SubModule>
+     <SubModule name="dpp_os_append" Register="149" Lut="304" T_Register="149(149)" T_Lut="304(304)"/>
+     <SubModule name="GEN1_DPP_buff" Register="19" Alu="23" Lut="2" Bsram="2" T_Register="19(19)" T_Alu="23(23)" T_Lut="2(2)" T_Bsram="2(2)"/>
+     <SubModule name="iu3ccw5" Lut="1" T_Lut="1(1)"/>
+     <SubModule name="dpp_buff_inst" Register="655" Alu="4" Lut="2023" T_Register="655(655)" T_Alu="4(4)" T_Lut="2023(2023)"/>
+     <SubModule name="iu3cdprx64" Lut="314" T_Lut="314(314)"/>
+     <SubModule name="iu3cdprx56" Lut="269" T_Lut="269(269)"/>
+     <SubModule name="iu3cdprx48" Lut="234" T_Lut="234(234)"/>
+     <SubModule name="iu3cdprx40" Lut="210" T_Lut="210(210)"/>
+     <SubModule name="iu3cdprx32" Lut="186" T_Lut="186(186)"/>
+     <SubModule name="iu3cdprx24" Lut="125" T_Lut="125(125)"/>
+     <SubModule name="iu3cdprx16" Lut="83" T_Lut="83(83)"/>
+     <SubModule name="iu3cdprx8" Lut="49" T_Lut="49(49)"/>
+    </SubModule>
+    <SubModule name="iu3r" Register="546" Alu="42" Lut="1087" Ssram="5" T_Register="1392(546)" T_Alu="200(42)" T_Lut="2852(1087)" T_Bsram="24(0)" T_Ssram="5(5)">
+     <SubModule name="usb3_ep0_inst" Register="159" Lut="202" T_Register="286(159)" T_Alu="21(0)" T_Lut="463(202)" T_Bsram="4(0)">
+      <SubModule name="ep0_transfer_out_mem_ping_pong" Lut="7" T_Register="43(0)" T_Alu="15(0)" T_Lut="59(7)" T_Bsram="2(0)">
+       <SubModule name="GEN_TRANSFER_OUT_MEM[0].transfer_out_mem_inst" Register="43" Alu="15" Lut="52" Bsram="2" T_Register="43(43)" T_Alu="15(15)" T_Lut="52(52)" T_Bsram="2(2)"/>
+      </SubModule>
+      <SubModule name="ep0_transfer_in_mem_ping_pong" Lut="71" T_Register="84(0)" T_Alu="6(0)" T_Lut="202(71)" T_Bsram="2(0)">
+       <SubModule name="GEN_TRANSFER_IN_MEM[0].transfer_in_mem_inst" Register="84" Alu="6" Lut="131" Bsram="2" T_Register="84(84)" T_Alu="6(6)" T_Lut="131(131)" T_Bsram="2(2)"/>
+      </SubModule>
+     </SubModule>
+     <SubModule name="gen_in_ep_ping_pong[1].transfer_in_mem_ping_pong_inst" Register="5" Lut="174" T_Register="185(5)" T_Alu="24(0)" T_Lut="455(174)" T_Bsram="4(0)">
+      <SubModule name="GEN_TRANSFER_IN_MEM[0].transfer_in_mem_inst" Register="90" Alu="12" Lut="142" Bsram="2" T_Register="90(90)" T_Alu="12(12)" T_Lut="142(142)" T_Bsram="2(2)"/>
+      <SubModule name="GEN_TRANSFER_IN_MEM[1].transfer_in_mem_inst" Register="90" Alu="12" Lut="139" Bsram="2" T_Register="90(90)" T_Alu="12(12)" T_Lut="139(139)" T_Bsram="2(2)"/>
+     </SubModule>
+     <SubModule name="gen_in_ep_ping_pong[2].transfer_in_mem_ping_pong_inst" Register="11" Lut="57" T_Register="128(11)" T_Alu="33(0)" T_Lut="297(57)" T_Bsram="12(0)">
+      <SubModule name="GEN_TRANSFER_IN_MEM[0].transfer_in_mem_inst" Register="39" Alu="11" Lut="80" Bsram="4" T_Register="39(39)" T_Alu="11(11)" T_Lut="80(80)" T_Bsram="4(4)"/>
+      <SubModule name="GEN_TRANSFER_IN_MEM[1].transfer_in_mem_inst" Register="39" Alu="11" Lut="79" Bsram="4" T_Register="39(39)" T_Alu="11(11)" T_Lut="79(79)" T_Bsram="4(4)"/>
+      <SubModule name="GEN_TRANSFER_IN_MEM[2].transfer_in_mem_inst" Register="39" Alu="11" Lut="81" Bsram="4" T_Register="39(39)" T_Alu="11(11)" T_Lut="81(81)" T_Bsram="4(4)"/>
+     </SubModule>
+     <SubModule name="gen_out_ep_ping_pong[1].transfer_out_mem_ping_pong" Register="2" Lut="188" T_Register="108(2)" T_Alu="32(0)" T_Lut="320(188)" T_Bsram="4(0)">
+      <SubModule name="GEN_TRANSFER_OUT_MEM[0].transfer_out_mem_inst" Register="53" Alu="16" Lut="66" Bsram="2" T_Register="53(53)" T_Alu="16(16)" T_Lut="66(66)" T_Bsram="2(2)"/>
+      <SubModule name="GEN_TRANSFER_OUT_MEM[1].transfer_out_mem_inst" Register="53" Alu="16" Lut="66" Bsram="2" T_Register="53(53)" T_Alu="16(16)" T_Lut="66(66)" T_Bsram="2(2)"/>
+     </SubModule>
+     <SubModule name="gen_out_ep_ping_pong[2].transfer_out_mem_ping_pong" Register="4" Lut="78" T_Register="139(4)" T_Alu="48(0)" T_Lut="230(78)">
+      <SubModule name="GEN_TRANSFER_OUT_MEM[0].transfer_out_mem_inst" Register="45" Alu="16" Lut="50" T_Register="45(45)" T_Alu="16(16)" T_Lut="50(50)"/>
+      <SubModule name="GEN_TRANSFER_OUT_MEM[1].transfer_out_mem_inst" Register="45" Alu="16" Lut="50" T_Register="45(45)" T_Alu="16(16)" T_Lut="50(50)"/>
+      <SubModule name="GEN_TRANSFER_OUT_MEM[2].transfer_out_mem_inst" Register="45" Alu="16" Lut="52" T_Register="45(45)" T_Alu="16(16)" T_Lut="52(52)"/>
+     </SubModule>
+    </SubModule>
+   </SubModule>
+  </SubModule>
+  <SubModule name="UserLayer_top_inst" T_Register="664(0)" T_Alu="21(0)" T_Lut="971(0)" T_Bsram="2(0)">
+   <SubModule name="ControlTransfer_inst" Register="474" Alu="21" Lut="648" Bsram="2" T_Register="474(474)" T_Alu="21(21)" T_Lut="648(648)" T_Bsram="2(2)"/>
+   <SubModule name="EP1_loopback_inst" Register="134" Lut="200" T_Register="134(134)" T_Lut="200(200)"/>
+   <SubModule name="EP2_speed_inst" Register="56" Lut="123" T_Register="56(56)" T_Lut="123(123)"/>
+  </SubModule>
+ </SubModule>
+</Module>

@@ -1,0 +1,76 @@
+// =========================================================================
+// USB2_desc_RWBW_desc.hex
+// =========================================================================
+
+// ======================== 1. 设备描述符 (Device Descriptor) ========================
+12 01                           // bLength = 18, bDescriptorType = 0x01 (Device)
+10 02                           // bcdUSB = 0x0210
+02 00 00                        // bDeviceClass = 0x02, bDeviceSubClass = 0x00, bDeviceProtocol = 0x00
+40                              // bMaxPacketSize0 = 64 bytes
+AA 33                           // idVendor = 0x33AA
+10 20                           // idProduct = 0x2010
+00 01                           // bcdDevice = 0x0100
+01 02 03                        // iManufacturer = 1, iProduct = 2, iSerialNumber = 3
+01                              // bNumConfigurations = 1
+00 00                                           // 2 bytes padding (填充)
+
+// ======================== 2. 设备限定描述符 (Device Qualifier) ========================
+0A 06                           // bLength = 10, bDescriptorType = 0x06 (Qualifier)
+00 02                           // bcdUSB = 0x0200
+EF 02 01                        // bDeviceClass = 0xEF, bDeviceSubClass = 0x02, bDeviceProtocol = 0x01
+40                              // bMaxPacketSize0 = 64 bytes
+01                              // bNumConfigurations = 1
+00                              // bReserved = 0x00
+00 00                                           // 2 bytes padding (填充)
+
+// ======================== 3. FS 配置描述符 ========================
+09 02 76 01 03 01 00 80 32      // FS Header [Config: wTotalLen=374, 3 Interfaces, Val=1]
+
+//==============================================================================
+//======================== 4. HS 配置描述符 - 46 Bytes ========================
+//==============================================================================
+09 02 2E 00 01 01 00 80 32      // Config: wTotalLen=46, 1 Interfaces, Val=1
+09 04 00 00 04 FF 00 00 04      // Interface: Num=0, Alt=0, 4 EPs, Class=0xFF
+07 05 01 02 00 02 00            // Endpoint: OUT (0x01), Attr=0x02, MaxPkt=512
+07 05 81 02 00 02 00            // Endpoint: IN (0x81), Attr=0x02, MaxPkt=512
+07 05 02 02 00 02 00            // Endpoint: OUT (0x02), Attr=0x02, MaxPkt=512
+07 05 82 02 00 02 00            // Endpoint: IN (0x82), Attr=0x02, MaxPkt=512
+
+// ======================== 5. 其他速率配置 ========================
+07                                              // Other Speed Configuration Descriptor
+
+// ======================== 6. HID Report Descriptor ========================
+05 01 09 00 A1 01 15 00 25 FF 19 01 29 08 95 10 // HID Report Descriptor (27 Bytes)
+75 08 81 02 19 01 29 08 91 02 C0
+
+// ======================== 7. BOS Descriptor ========================
+05 0F 21 00 01                  // BOS Header: wTotalLength=33, 1 Caps
+1C 10 05 00                     // bLength = 28, Type = 0x10, SubType = 0x05 (Platform Cap)
+DF 60 DD D8 89 45 C7 4C 9C D2 65 9D 9E 64 8A 9F// PlatformCapabilityUUID (MS OS 2.0 UUID)
+00 00 03 06                     // dwWindowsVersion = 0x06030000
+A8 00                           // wTotalLength = 168 bytes
+01                              // bMS_VendorCode = 0x01
+00                              // bAltEnumCode = 0x00
+
+// ======================== 8. 字符串描述符 (String Descriptors) ========================
+04 03 09 04 // String 0: Supported Languages
+14 03 47 00 6F 00 77 00 69 00 6E 00 73 00 65 00 6D 00 69 00 // String 1 (VENDOR): "Gowinsemi"
+1E 03 42 00 61 00 6E 00 64 00 77 00 69 00 64 00 74 00 68 00 20 00 54 00 65 00 73 00 74 00 // String 2 (PRODUCT): "Bandwidth Test"
+0A 03 54 00 45 00 53 00 54 00 // String 3 (SERIAL): "TEST"
+18 03 57 00 69 00 6E 00 55 00 53 00 42 00 20 00 42 00 75 00 6C 00 6B 00 // String 4 (STR4): "WinUSB Bulk"
+1C 03 48 00 49 00 44 00 20 00 49 00 6E 00 74 00 65 00 72 00 66 00 61 00 63 00 65 00 // String 5 (STR5): "HID Interface"
+18 03 44 00 46 00 55 00 20 00 52 00 75 00 6E 00 74 00 69 00 6D 00 65 00 // String 6 (STR6): "DFU Runtime"
+
+// ======================== 9. DFU Mode Device/Config ========================
+12 01                           // bLength = 18, bDescriptorType = 0x01 (Device)
+10 02                           // bcdUSB = 0x0210
+00 00 00                        // bDeviceClass = 0x00, bDeviceSubClass = 0x00, bDeviceProtocol = 0x00
+40                              // bMaxPacketSize0 = 64 bytes
+AA 33                           // idVendor = 0x33AA
+01 FE                           // idProduct = 0xFE01
+00 01                           // bcdDevice = 0x0100
+01 02 03                        // iManufacturer = 1, iProduct = 2, iSerialNumber = 3
+01                              // bNumConfigurations = 1
+09 02 1B 00 01 01 00 80 32      // DFU Mode Config Descriptor [Config: wTotalLen=27, 1 Interfaces, Val=1]
+09 04 00 00 00 FE 01 02 06      // DFU Mode Payload [Interface: Num=0, Alt=0, 0 EPs, Class=0xFE]
+09 21 0B FF 00 00 02 10 01      // DFU Mode Payload

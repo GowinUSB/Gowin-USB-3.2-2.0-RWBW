@@ -1,0 +1,31 @@
+Reading netlist file: "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\gwsynthesis\gowin_usb_refdesign.vg"
+Parsing netlist file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\gwsynthesis\gowin_usb_refdesign.vg" completed
+Processing netlist completed
+Reading constraint file: "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\src\constrs\gowin_usb_refdesign.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1132) :  'usb3_top/cnt4_clr' was determined to be a clock but was not created.
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\pnr\gowin_usb_refdesign.power.html" completed
+Generate file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\pnr\gowin_usb_refdesign.pin.html" completed
+Generate file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\pnr\gowin_usb_refdesign.rpt.html" completed
+Generate file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\pnr\gowin_usb_refdesign.rpt.txt" completed
+Generate file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\pnr\gowin_usb_refdesign.tr.html" completed
+Generate file "E:\4.upload_version\0.IP_renew\1.9.12.04\1.reserved\USB3+2_RWBW_DK_USB_GW5AT60_V1.1.2\impl\pnr\gowin_usb_refdesign.tr" completed
+Wed Oct 14 09:38:48 2026
+
