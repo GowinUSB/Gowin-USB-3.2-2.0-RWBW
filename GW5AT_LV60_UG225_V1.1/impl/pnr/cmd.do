@@ -1,0 +1,21 @@
+-d E:\4.upload_version\1.USB2+3_RWBW\USB3+2_GW5AT60_RWBW_Ver1.2\GW5AT_LV60_UG225_V1.1\impl\gwsynthesis\gowin_usb_refdesign.vg
+-p GW5AT-60B-UBGA225-2
+-pn GW5AT-LV60UG225C2/I1
+-cst E:\4.upload_version\1.USB2+3_RWBW\USB3+2_GW5AT60_RWBW_Ver1.2\GW5AT_LV60_UG225_V1.1\src\constrs\gowin_usb_refdesign.cst
+-cfg E:\4.upload_version\1.USB2+3_RWBW\USB3+2_GW5AT60_RWBW_Ver1.2\GW5AT_LV60_UG225_V1.1\impl\pnr\device.cfg
+-sdc E:\4.upload_version\1.USB2+3_RWBW\USB3+2_GW5AT60_RWBW_Ver1.2\GW5AT_LV60_UG225_V1.1\src\constrs\gowin_usb_refdesign.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 1
+-route_option 2
+-retiming_resource none
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
+-enable_dsrm 1
+-csr E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/serdes/serdes.csr

@@ -1,0 +1,208 @@
+{
+    "Device": "GW5AT-60B",
+    "Files": [
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/include/MSOS20_pkg.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/include/interface_usb.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/gowin_pll/gowin_pll.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/gowin_pll/gowin_pll_mod.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/i2c_master/i2c_master.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/pll_init.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/serdes/serdes.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/serdes/upar_arbiter/upar_arbiter.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/serdes/usb3_2_phy/usb3_2_phy.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/sscpll/sscpll.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/USB3_2_Device_Controller_Top.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/transfer_in_mem.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/transfer_in_mem_ping_pong.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/transfer_out_mem.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/transfer_out_mem_ping_pong.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_2_device_controller.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_const.vh",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_ep.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_ep0.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_ep0in_ram.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_ltssm_device.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_macro_define.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_protocol.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb_device_controller/usb_device_controller.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/TOP.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/USB_EP0_ctrl.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb2_top.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_des/USB2_desc_RWBW_desc_params.vh",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_des/usb_descriptor.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/clk_cross_fifo.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/sync_rx_pkt_fifo.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/sync_tx_pkt_fifo.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/usb_cdc_in_buf.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/usb_cdc_out_buf.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/usb_ep_top.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/usb_ram_in_mem.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB2.0/usb_endpoint/usb_ram_out_mem.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/iic/gw_i2c_master.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/iic/iic_controller.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/iic/master_sram_iic.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/usb3_2_user_layer/ControlTransfer.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/usb3_2_user_layer/EP1_loopback.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/usb3_2_user_layer/EP2_INT.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/usb3_2_user_layer/EP2_speed.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/usb3_2_user_layer/UserLayer_top.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/rtl/USB3.2/usb3_top.sv",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_link.vg",
+            "Type": "verilog"
+        },
+        {
+            "Path": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/src/ip/usb3_2_device_controller/usb3_pipe.vg",
+            "Type": "verilog"
+        }
+    ],
+    "IncludePath": [
+    ],
+    "LoopLimit": 2000,
+    "ResultFile": "E:/4.upload_version/1.USB2+3_RWBW/USB3+2_GW5AT60_RWBW_Ver1.2/GW5AT_LV60_UG225_V1.1/impl/temp/rtl_parser.result",
+    "Top": "usb2_3_top",
+    "VerilogStd": "sysv",
+    "VhdlStd": "vhdl_2008"
+}

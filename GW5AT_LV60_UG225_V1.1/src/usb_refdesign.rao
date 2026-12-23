@@ -1,0 +1,545 @@
+<?xml version="1" encoding="UTF-8"?>
+<GAO_CONFIG>
+    <Version>3.0</Version>
+    <Mode>Standard</Mode>
+    <AoCore index="0" sample_clock="pclk" trig_type="0" storage_depth="1024" window_num="1" capture_amount="1024" implementation="0" trigger_pos="200" module_name="usb2_3_top" force_trigger_by_falling_edge="false" capture_init_data_enabled="false">
+        <SignalList>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[5:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/cc_orient[1:0]">
+                <Signal>usb3_top/cc_orient[1]</Signal>
+                <Signal>usb3_top/cc_orient[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">usb3_top/phy_pipe_rx_start_block</Signal>
+            <Signal capture_enable="true">usb3_top/phy_pipe_rx_valid</Signal>
+            <Bus capture_enable="true" name="usb3_top/phy_pipe_rx_data_k[3:0]">
+                <Signal>usb3_top/phy_pipe_rx_data_k[3]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data_k[2]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data_k[1]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data_k[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_pipe_rx_data[63:0]">
+                <Signal>usb3_top/phy_pipe_rx_data[63]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[62]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[61]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[60]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[59]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[58]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[57]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[56]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[55]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[54]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[53]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[52]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[51]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[50]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[49]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[48]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[47]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[46]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[45]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[44]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[43]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[42]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[41]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[40]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[39]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[38]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[37]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[36]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[35]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[34]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[33]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[32]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[31]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[30]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[29]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[28]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[27]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[26]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[25]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[24]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[23]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[22]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[21]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[20]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[19]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[18]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[17]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[16]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[15]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[14]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[13]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[12]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[11]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[10]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[9]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[8]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[7]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[6]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[5]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[4]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[3]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[2]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[1]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_pipe_rx_sync_head[3:0]">
+                <Signal>usb3_top/phy_pipe_rx_sync_head[3]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_sync_head[2]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_sync_head[1]</Signal>
+                <Signal>usb3_top/phy_pipe_rx_sync_head[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">usb3_top/phy_pipe_tx_start_block</Signal>
+            <Signal capture_enable="true">usb3_top/phy_pipe_tx_valid</Signal>
+            <Bus capture_enable="true" name="usb3_top/phy_pipe_tx_data_k[3:0]">
+                <Signal>usb3_top/phy_pipe_tx_data_k[3]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data_k[2]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data_k[1]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data_k[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_pipe_tx_data[63:0]">
+                <Signal>usb3_top/phy_pipe_tx_data[63]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[62]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[61]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[60]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[59]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[58]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[57]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[56]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[55]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[54]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[53]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[52]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[51]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[50]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[49]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[48]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[47]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[46]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[45]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[44]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[43]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[42]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[41]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[40]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[39]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[38]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[37]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[36]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[35]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[34]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[33]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[32]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[31]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[30]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[29]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[28]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[27]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[26]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[25]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[24]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[23]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[22]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[21]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[20]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[19]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[18]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[17]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[16]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[15]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[14]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[13]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[12]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[11]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[10]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[9]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[8]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[7]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[6]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[5]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[4]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[3]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[2]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[1]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_pipe_tx_sync_head[3:0]">
+                <Signal>usb3_top/phy_pipe_tx_sync_head[3]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_sync_head[2]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_sync_head[1]</Signal>
+                <Signal>usb3_top/phy_pipe_tx_sync_head[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_rx_status[2:0]">
+                <Signal>usb3_top/phy_rx_status[2]</Signal>
+                <Signal>usb3_top/phy_rx_status[1]</Signal>
+                <Signal>usb3_top/phy_rx_status[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_power_down[1:0]">
+                <Signal>usb3_top/phy_power_down[1]</Signal>
+                <Signal>usb3_top/phy_power_down[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_tx_deemph[11:0]">
+                <Signal>usb3_top/phy_tx_deemph[11]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[10]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[9]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[8]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[7]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[6]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[5]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[4]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[3]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[2]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[1]</Signal>
+                <Signal>usb3_top/phy_tx_deemph[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_tx_margin[2:0]">
+                <Signal>usb3_top/phy_tx_margin[2]</Signal>
+                <Signal>usb3_top/phy_tx_margin[1]</Signal>
+                <Signal>usb3_top/phy_tx_margin[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/phy_tx_fifo_wr_num[4:0]">
+                <Signal>usb3_top/phy_tx_fifo_wr_num[4]</Signal>
+                <Signal>usb3_top/phy_tx_fifo_wr_num[3]</Signal>
+                <Signal>usb3_top/phy_tx_fifo_wr_num[2]</Signal>
+                <Signal>usb3_top/phy_tx_fifo_wr_num[1]</Signal>
+                <Signal>usb3_top/phy_tx_fifo_wr_num[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">usb3_top/CCSelect</Signal>
+            <Signal capture_enable="true">usb3_top/phy_tx_detrx_lpbk</Signal>
+            <Signal capture_enable="true">usb3_top/phy_tx_elecidle</Signal>
+            <Signal capture_enable="true">usb3_top/phy_rx_elecidle</Signal>
+            <Signal capture_enable="true">usb3_top/phy_phy_status</Signal>
+            <Signal capture_enable="true">usb3_top/phy_pwrpresent</Signal>
+            <Signal capture_enable="true">usb3_top/phy_tx_swing</Signal>
+            <Signal capture_enable="true">usb3_top/phy_rate</Signal>
+            <Signal capture_enable="true">usb3_top/attached</Signal>
+            <Signal capture_enable="true">usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/serdes_astat_i_phy0[5]</Signal>
+            <Signal capture_enable="true">usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/serdes_astat_i_phy1[5]</Signal>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_active</Signal>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[63:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[63]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[62]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[61]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[60]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[59]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[58]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[57]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[56]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[55]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[54]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[53]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[52]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[51]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[50]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[49]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[48]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[47]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[46]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[45]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[44]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[43]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[42]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[41]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[40]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[39]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[38]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[37]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[36]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[35]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[34]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[33]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[32]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[31]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[30]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[29]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[28]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[27]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[26]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[25]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[24]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[23]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[22]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[21]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[20]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[19]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[18]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[17]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[16]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[15]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[14]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[13]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[12]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[11]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[10]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[9]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[8]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_datak[3:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_datak[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_datak[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_datak[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/in_datak[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_active</Signal>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[63:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[63]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[62]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[61]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[60]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[59]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[58]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[57]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[56]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[55]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[54]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[53]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[52]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[51]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[50]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[49]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[48]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[47]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[46]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[45]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[44]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[43]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[42]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[41]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[40]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[39]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[38]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[37]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[36]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[35]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[34]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[33]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[32]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[31]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[30]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[29]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[28]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[27]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[26]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[25]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[24]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[23]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[22]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[21]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[20]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[19]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[18]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[17]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[16]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[15]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[14]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[13]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[12]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[11]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[10]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[9]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[8]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_data[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_datak[3:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_datak[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_datak[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_datak[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/outp_datak[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/ltssm_exit_u0</Signal>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/ltssm_enter_u0</Signal>
+            <Bus capture_enable="true" name="usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/Inst_usb3_2_phy/Inst_usb3_1_phy/Inst_upar_csr/state[3:0]">
+                <Signal>usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/Inst_usb3_2_phy/Inst_usb3_1_phy/Inst_upar_csr/state[3]</Signal>
+                <Signal>usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/Inst_usb3_2_phy/Inst_usb3_1_phy/Inst_upar_csr/state[2]</Signal>
+                <Signal>usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/Inst_usb3_2_phy/Inst_usb3_1_phy/Inst_upar_csr/state[1]</Signal>
+                <Signal>usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/Inst_usb3_2_phy/Inst_usb3_1_phy/Inst_upar_csr/state[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[7:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[7:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[15:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[15]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[14]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[13]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[12]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[11]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[10]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[9]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[8]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wValue[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[15:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[15]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[14]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[13]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[12]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[11]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[10]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[9]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[8]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wIndex[0]</Signal>
+            </Bus>
+            <Bus capture_enable="true" name="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[15:0]">
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[15]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[14]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[13]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[12]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[11]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[10]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[9]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[8]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[7]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[6]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[5]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[4]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[3]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[2]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[1]</Signal>
+                <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wLength[0]</Signal>
+            </Bus>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/request_active</Signal>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/wait_user_commit_request</Signal>
+            <Signal capture_enable="true">usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/request_commit</Signal>
+        </SignalList>
+        <Triggers>
+            <Trigger index="0">
+                <SignalList>
+                    <Bus restorename="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[5:0]">
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[5]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[4]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[3]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[2]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[1]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/ltssm_state[0]</Signal>
+                    </Bus>
+                    <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/ltssm_exit_u0</Signal>
+                    <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3l/ltssm_enter_u0</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="1">
+                <SignalList>
+                    <Signal>usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/serdes_astat_i_phy0[5]</Signal>
+                    <Signal>usb3_top/SerDes_Top_inst/USB3_2_PHY_Top_inst/serdes_astat_i_phy1[5]</Signal>
+                    <Signal>usb3_top/phy_pipe_rx_valid</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="2">
+                <SignalList>
+                    <Signal>usb3_top/phy_rate</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="3">
+                <SignalList>
+                    <Bus restorename="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[7:0]">
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[7]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[6]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[5]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[4]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[3]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[2]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[1]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bmRequestType[0]</Signal>
+                    </Bus>
+                    <Bus restorename="usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[7:0]">
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[7]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[6]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[5]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[4]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[3]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[2]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[1]</Signal>
+                        <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/bRequest[0]</Signal>
+                    </Bus>
+                    <Signal>usb3_top/USB3_2_Device_Controller_Top_inst/usb3_2_device_controller_inst/iu3r/request_active</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="4"/>
+            <Trigger index="5"/>
+            <Trigger index="6"/>
+            <Trigger index="7"/>
+            <Trigger index="8"/>
+            <Trigger index="9"/>
+            <Trigger index="10"/>
+            <Trigger index="11"/>
+            <Trigger index="12"/>
+            <Trigger index="13"/>
+            <Trigger index="14"/>
+            <Trigger index="15"/>
+        </Triggers>
+        <MatchUnits>
+            <MatchUnit index="0" enabled="1" match_type="1" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="XXXXXXXX" value1="00000000" trigger="0"/>
+            <MatchUnit index="1" enabled="1" match_type="1" counter_enable="1" counter_width="4" counter="10" countinuous="1" func="0" value0="XXX" value1="000" trigger="1"/>
+            <MatchUnit index="2" enabled="1" match_type="1" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="X" value1="0" trigger="2"/>
+            <MatchUnit index="3" enabled="1" match_type="1" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="XXXXXXXXXXXXXXXXX" value1="00000000000000000" trigger="3"/>
+            <MatchUnit index="4" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="5" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="6" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="7" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="8" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="9" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="10" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="11" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="12" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="13" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="14" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="15" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+        </MatchUnits>
+        <Expressions type="Dynamic" ex_implementation="1">
+            <Expression>M0</Expression>
+        </Expressions>
+    </AoCore>
+    <GAO_ID>1110101011111100</GAO_ID>
+</GAO_CONFIG>
